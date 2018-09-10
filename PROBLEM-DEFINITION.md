@@ -19,7 +19,14 @@
 |10.How should it move?|
 |11.How should bug bot make sound to indicate?|
 
+### Obtain the information through basic survey and customer interaction and arrive at requirements
 
+|Observation and from lit.survey|Requirements|
+|-------------------------------|------------|
+|1.Based on the shape and size and it's movements and sound|Audience must recognize the insects and get information about it.|
+|2.Based on the cost of different materials used in project|It should not exceed more than Rs.5,000|
+|3.Based on the weight of other bug bot and size that it can easy to walk or move|The total weight should not exceed 0.5 kg|
+|4.Model may be kept used for many years|It should be prepared with quality materials.|
 
 
 
