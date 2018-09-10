@@ -1,9 +1,12 @@
    # PROBLEM DEFINITION
- 
-     1.Need statement:Design a bug bot                    
-     2.Designers     : Rahul, M.M Karthik , M.R Vijaykumar , Darshan
-     3.Clients       : Preethi  madam
-     4.Users         : Audience(adults and old-age )
+1.Need statement :Design a bug bot 
+
+2.Designers      :Rahul,M.M Karthik,M.R Vijaykumar,Darshan
+
+3.Clients        : Preethi madam 
+
+4.Users          :Audience(adults and old-age) 
+   
 
 | Questions such as| The question helps the designer to|
 |--------------------|-------------------------------------|
@@ -28,8 +31,35 @@
 |3.Based on the weight of other bug bot and size that it can easy to walk or move|The total weight should not exceed 0.5 kg|
 |4.Model may be kept used for many years|It should be prepared with quality materials.|
 
+###  1.1 Identify client's objectives
+Step 1:Prepare a list of client's objectives
 
+|sl.no|objectives|
+|-----|----------|
+|01|Bug bot must be designed well|
+|02|Bug bot must be made of low cost|
+|03|Bug bot should be more sensitive it means it can sense the audience who are going to touch it can move or make sound.|
+|04|It should be easy to handle.|
 
+### 1.2 Prioritize the identified design objectives
+
+Priority among various objectives is set through a technique called pair-wise Comparison Chart(PCC)
+
+|Objectives|Design|Cost Efficient|Easy to handle|
+|--------------|------|--------------|---------------|
+|Design|****|1|0|
+|Cost efficient|1|****|1|
+|Easy to handle|1|1|****|
+
+Rank the objectives in order of decreasing value of importance and the list is
+
+1.It should be easy to handle.
+
+2.It should be of low cost.
+
+3.It should be deigned well.
+
+__Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows__
 
 
 
