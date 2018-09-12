@@ -61,6 +61,9 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 __Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows__
 
+|Problem definition version 1.1|
+|------------------|------------|----------|
+|Design a bug bot which is used in museum or at any science place.which is representation of an insect . with that it should be able to stay at limited space, it should be able be affordable, it should be of low maintenance.|
 
 
 
