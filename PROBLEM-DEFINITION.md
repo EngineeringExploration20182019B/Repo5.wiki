@@ -59,11 +59,37 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 3.It should be deigned well.
 
-__Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows__
+### Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows ###
 
 |Problem definition version 1.1|
-|------------------|------------|----------|
-|Design a bug bot which is used in museum or at any science place.which is representation of an insect . with that it should be able to stay at limited space, it should be able be affordable, it should be of low maintenance.|
+|---------------------------------------|
+|"Design a bug bot which is used in museum or at any science place.which is representation of an insect . with that it should be able to stay at limited space, it should be able be affordable, it should be of low maintenance."|
+
+
+1.2 Identify constraints
+
+1.It should cost under Rs.5000/-.
+
+2.It should be able to work by battery and low power consuming.
+
+3.It should be built with non toxic materials.
+
+|Problem definition version 1.2|
+|------------------------------------|
+|"Design a bug bot which is used in insect museum and and in public science place.Which the bug bot is made at low cost that at is under Rs.5000/- .It should be able to consume less power and work by battery .it should be built or constructed with non toxic material."|
+
+1.3 Identify functions
+
+1.It should be able to move forward , back ward , left , right.
+
+2.It should be able to make sound and more sensitive towards the audience.
+
+3.It should have lighting.
+
+
+|Problem definition version 1.3 |
+|------------------------------|
+|"Design a bug bot which is used in museum or at an public science place .Which the bug bot is made at low cost that at under Rs.5000/-.it should be able consume less power and work with battery .It should have built or construct with non toxic material. Which it be able to move forward ,backward, ,left ,right .it should be to make sound and more sensitive towards the audience .It should  make transformations."|
 
 
 
