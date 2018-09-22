@@ -4,7 +4,7 @@ The modern robots were in factories as industrial revolution , which allowed the
 The first use of modern robots were in factories as industrial robots –simple fixed machines capable of manufacturing tasks which allowed production with less need for human assistance. Digitally controlled industrial robots and robots using artificial intelligence have been since the 2000s.
  
 Fig.1.Harvard ambulatory microrobot
- 
+ ![](https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/screen-shot-2018-07-02-at-5-57-54-pm-1530568692.png?resize=768:*)
 Fig.2.Housefly robot.
 1.Source:
 For designing a bug bot we have gone through searching some of information . we have collected sufficient information from the websites in google such as instructables.com and we got some of the bug bots such as phoenix hexapod walking spider robot, walterarduino spider robot, hexa robot and about their working and how we need to construct bug bots.(further information below there are links provided in reference section).
@@ -16,7 +16,7 @@ For designing a bug bot we have gone through searching some of information . we 
 
 Spider bot:
  We are designing the spider robot for existing problem. this spider bot helps in recognise to existing spiders by making their leg movements by moving forward,backward,left, right and making its own movements other than any other insects. Which helps in museum and science public places by making their models.
- 	
+ 	![](https://pre00.deviantart.net/c411/th/pre/f/2013/361/9/1/spiderbot_by_sime242-d6zlzv3.jpg)
                                                                   Fig.3.
 
 
