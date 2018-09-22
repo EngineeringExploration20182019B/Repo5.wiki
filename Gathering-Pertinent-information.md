@@ -1,4 +1,4 @@
-# History of Bug bot :
+## History of bug bot:
 For more than a decade ,  researchers at Harvard University have been working on developing tiny flying robots. The United States Defence Advanced Research Projects Agency funded early research  in hopes that it would lead to stealth surveillance solutions for the battlefield and urban situations. Inspired by the biology of a fly, early efforts focused on getting the robot airborne .Flight was achieved in 2007 , but forward motion required a guideline since it was not possible to build control mechanisms on board. UC Berkely robotic researcher nor fearing called the achievement” a major breakthrough” for micro scale robotics.
 The modern robots were in factories as industrial revolution , which allowed the use of complex mechanics with small compact motors .In the early 20th century ,the notion of a humanoid machine was developed . Today  , one can envisage human-sized robots with the capacity for near-human thoughts and movement.
 The first use of modern robots were in factories as industrial robots –simple fixed machines capable of manufacturing tasks which allowed production with less need for human assistance. Digitally controlled industrial robots and robots using artificial intelligence have been since the 2000s.
@@ -130,18 +130,18 @@ The Pheonix Hexapod Robot has a more natural looking, more articulate leg and bo
                            Fig.10.Pheonix Hexapod Sensor
 
 2.WALTER ARDUINO ROBOT:
-Walter Arduino robots can avoid obstacles using HC-sr04 ultrasonic sensors.
-To add character as a bug , Walter also a photovore, means he is attracted to light. Photo diodes are used to detect light.There are random values generated in the arduino sketch to make Walter decides when he wants to stop  to rest , and also to randomly changes his gait speed . and it may cost about Rs $135.
+1. Walter Arduino robots can avoid obstacles using HC-sr04 ultrasonic sensors.
+1. To add character as a bug , Walter also a photovore, means he is attracted to light. Photo diodes are used to detect light.There are random values generated in the arduino sketch to make Walter decides when he wants to stop  to rest , and also to randomly changes his gait speed . and it may cost about Rs 35.
 
 It is an model of an insect , intend to have tact each button under each of Walter’s feet so he would have a surface sensors. But the battery (a portable power ban for smart phones)  ironically the weight of the robot is not enough to able to press the upside down button.
 
  
-                     Fig.11.Walter  The  Arduino  insect  robot.
+                                         Fig.11.Walter  The  Arduino  insect  robot.
 3.HEXA ROBOT :
 The bot takes the plant for walks and announces when it needs to be watered….        
 Hexa , developed by the Beijing-based Vincross,is a six-legged bot with 19 servos ,infrared and 720p camesras a customizable linix-based OS , and big ambitions .The new robot mod ,developed by vincross robotics sun tianqi ,is “an installation project of a walking succulent plant ‘’hexa  optical and spatial sensors allow it to watch and learn from the world around it ,and allow you to create interesting and intelligent functionality.
  
-              Fig.12.Hexa plant carrying robot.
+                                          Fig.12.Hexa plant carrying robot.
 
 
 7. Relevant Ideas:
@@ -175,25 +175,16 @@ References:
 Journals and Books :                                                                                                                     
 3. U. Saranli, M. Buehler, and D. E. Koditschek, “Rhex-A simple and highlymobilehexapodrobot,”Int.J.Robot.Res.,vol.20,pp.616-631, 2001.
 4.SIRVENT: Sistema reconfigurable para la navegaciónbasadaenvisiónderobotscaminantesyrodantesenentornosnaturales.[Online]. Available:http://www.iri.upc.edu/project/show/42.
-  5.Robot	insect	'Genghis'.	[Online].	Available:http://www.sciencephoto.com/media/344230/view
-  6.B.L.Luk,D.S.Cooke,S.Galt,A.A.Collie,andS.Chen,“Intelligent legged climbing service robot for remote maintenance applications in hazardous environments,” Robotics and Autonomous Systems, vol. 53, pp. 142-152,2005.
-  7.K. Berns, V. Kepplin, W. Ilg, and R. Dillmann, “Experiments with a stereo camera head for the local navigation of LAURON III,” ForschungszentrumInformatik Karlsruhe, Germany,1993.
+5.Robot	insect	'Genghis'.	[Online].	Available:http://www.sciencephoto.com/media/344230/view  6.B.L.Luk,D.S.Cooke,S.Galt,A.A.Collie,andS.Chen,“Intelligent legged climbing service robot for remote maintenance applications in hazardous environments,” Robotics and Autonomous Systems, vol. 53, pp. 142-152,2005.                    7.K. Berns, V. Kepplin, W. Ilg, and R. Dillmann, “Experiments with a stereo camera head for the local navigation of LAURON III,” ForschungszentrumInformatik Karlsruhe, Germany,1993.
 
 1.Source:
 a.https://ephjournal.com/index.php/se/article/view/685
-b.https://www.instructables.com/id/DIY-Spider-RobotQuad-robot-Quadruped/
-
- c. https://www.instructables.com/id/DIY-Spider-RobotQuad-robot-Quadruped/
-
- d.https://youtu.be/fiQbOWvqVco
- e.https://www.electrical4u.com/what-is-servo-motor/
- f.https://www.arduino.cc/
- g. U. Saranli, M. Buehler, and D. E. Koditschek, “Rhex-A simple and highlymobilehexapodrobot,”Int.J.Robot.Res.,vol.20,pp.616-631, 2001.
+b.https://www.instructables.com/id/DIY-Spider-RobotQuad-robot-Quadruped/                                                  c. https://www.instructables.com/id/DIY-Spider-RobotQuad-robot-Quadruped/                            d.https://youtu.be/fiQbOWvqVco                                                                                 e.https://www.electrical4u.com/what-is-servo-motor/
+f.https://www.arduino.cc/                                                                                                 g. U. Saranli, M. Buehler, and D. E. Koditschek, “Rhex-A simple and highlymobilehexapodrobot,”Int.J.Robot.Res.,vol.20,pp.616-631, 2001.
 
 3.DIY’s
 
 1. https://www.instructables.com/id/DIY-Spider-RobotQuad-robot-Quadruped/
-
 2.  https://www.instructables.com/id/DIY-Spider-RobotQuad-robot-Quadruped/
 3. https://youtu.be/fiQbOWvqVco
 4.https://www.universal.robots.com/applications
