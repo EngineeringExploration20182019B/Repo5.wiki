@@ -1,1 +1,42 @@
-xvxvxfv
+### Below are the identified and prioritized objectives ###
+1.It should be easy to handle.
+
+2.It should of low cost.
+
+3.It should be designed well.
+
+### Assign the weightage for the stated objectives ###
+
+|Objectives|weightage|
+|-----------|------------|
+|Easy to handle|8|
+|Low cost|6|
+|Designed well|4|
+
+### PUGH CHART ###
+|Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
+|--------|--------|---|----------|--------|
+|Easy to use|++|+|DATUM|+|
+|Low cost|+|++|DATUM|0|
+|Designed well|++|-|DATUM|--|
+|+ Score|30|20|0|8|
+|- Score|0|--|0|-8|
+|Total|30|16|0|0|
+
+### The Best concept selected is Concept 1
+
+### Justification
+|Design idea no.|Objectives|Score given|Justification|
+|---------------|------------|---------|-----------|
+|1.|Easy to use|++|As compared to datum the concept 1 is made of 3d printed material and 4 servo motor holds  the components more fit|
+||Low cost|+|As compared to datum the concept is low cost because in datum we are going to use more number of gear motor|
+||Designed well|++|As compared to datum the concept is more designed with 3d print materials|
+|2.|Easy to use|+|as compared to datum the concept 2 is of small size and weight|
+||low cost|++|As compared to datum the concept 2 is made by only 2 motors 4 internal uv sensors|
+||Designed well|-|As compared to datum the concept 2 is quite simple because we are not using 3d printed materials|
+|3.|Easy to use|||
+||Low cost|||
+||Designed well|||
+|4.|Easy to use|+|As compared to datum it is easy to use all the parts are fitted inside the body|
+||Low cost|0||
+||Designed well|--|As compared to datum it is not made with 3d printed materials|
