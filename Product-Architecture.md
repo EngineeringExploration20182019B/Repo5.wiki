@@ -40,3 +40,9 @@
 |4.|Easy to use|+|As compared to datum it is easy to use all the parts are fitted inside the body|
 ||Low cost|0||
 ||Designed well|--|As compared to datum it is not made with 3d printed materials|
+
+### Product architecture
+1. Creation of functional structure:
+
+|Bug bot|
+|-------|
