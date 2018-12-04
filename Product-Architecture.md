@@ -47,20 +47,20 @@
 ![new doc 2018-12-04 11 52 02_1](https://user-images.githubusercontent.com/42277988/49423073-1ac79580-f7bc-11e8-8f26-b8b6a38b812f.jpg)
 
 
-2.### Clustering the associated functions and sub functions:
+### 2. Clustering the associated functions and sub functions:
 
 ![new doc 2018-12-04 11 52 02_3](https://user-images.githubusercontent.com/42277988/49423167-7560f180-f7bc-11e8-8c4b-646b6b664693.jpg)
 
-3.### Transformation:
+### 3.Transformation:
 
 ![new doc 2018-12-04 11 52 02_2](https://user-images.githubusercontent.com/42277988/49423219-ba852380-f7bc-11e8-9a4e-1d58baa91af5.jpg)
 
-4.### Component Heirarchy:
+### 4. Component Heirarchy:
 
 ![new doc 2018-12-04 11 52 02_4](https://user-images.githubusercontent.com/42277988/49423276-f324fd00-f7bc-11e8-8046-6cb3543226d6.jpg)
 
 
-5.### Geometric Layout:
+### 5. Geometric Layout:
 
 ![new doc 2018-12-04 11 52 02_5](https://user-images.githubusercontent.com/42277988/49423348-33847b00-f7bd-11e8-83b9-3442481a801c.jpg)
 
