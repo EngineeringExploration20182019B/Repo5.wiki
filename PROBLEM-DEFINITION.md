@@ -17,7 +17,7 @@
 |5.Who are going to use this model?|
 |6.Is it cost under 5,000?|
 |7.Is it less battery consumption model?|Identify constraints|
-|8.Is it small size of height of 15cm and weighs nearly under 0.5kg?|
+|8.Is it small size of height of 15cm and weighs nearly under 2 kg?|
 |9.How should bug bot interact with audience?|Establish functions|
 |10.How should it move?|
 |11.How should bug bot make sound to indicate?|
@@ -70,13 +70,13 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 1.It should cost under Rs.5000/-.
 
-2.It should be able to work by battery and low power consuming.
+2.It should be able to consume less power.
 
 3.It should be built with non toxic materials.
 
 |Problem definition version 1.2|
 |------------------------------------|
-|"Design a bug bot which is used in insect museum and and in public science place.Which the bug bot is made at low cost that at is under Rs.5000/- .It should be able to consume less power and work by battery .it should be built or constructed with non toxic material."|
+|"Design a bug bot which is used in insect museum and and in public science place.Which the bug bot is made at low cost that at is under Rs.5000/- .It should be able to consume less power .it should be built or constructed with non toxic material."|
 
 1.3 Identify functions
 
@@ -84,12 +84,12 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 2.It should be able to make sound and more sensitive towards the audience.
 
-3.It should have lighting.
+3.It should have different functions.
 
 
 |Problem definition version 1.3 |
 |------------------------------|
-|"Design a bug bot which is used in museum or at an public science place .Which the bug bot is made at low cost that at under Rs.5000/-.it should be able consume less power and work with battery .It should have built or construct with non toxic material. Which it be able to move forward ,backward, ,left ,right .it should be to make sound and more sensitive towards the audience .It should  make transformations."|
+|"Design a bug bot which is used in museum or at an public science place .Which the bug bot is made at low cost that at under Rs.5000/-.it should be able consume less power .It should have built or construct with non toxic material. Which it be able to move forward ,backward, ,left ,right .it should be to make sound and more sensitive towards the audience .It should  make transformations."|
 
 
 
