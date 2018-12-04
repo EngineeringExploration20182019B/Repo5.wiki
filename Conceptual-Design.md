@@ -29,6 +29,8 @@
 
 ### Concept 2:
 
+![new doc 2018-12-04 10 30 54_4](https://user-images.githubusercontent.com/42277988/49420598-3f1e7480-f7b2-11e8-8075-51bcd7de7d42.jpg)
+
 
 
 
