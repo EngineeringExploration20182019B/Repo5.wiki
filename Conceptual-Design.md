@@ -14,6 +14,13 @@
 
 
 ## Morphological Chart
+|Function           |Mean 1              |Mean 2        |Mean 3         |Mean 4         |
+|1.Movements	    |By legs	         |By balls	|By gears	| By under wheel|
+2.Sensing Obstacles |	Ultrasonic Sensor|By antenna	|Image sensor	|Touch Sensor   |
+3.Making Sound	    |Buzzer	         |Siren	        |  ---	        |   ----        |
+
+
+
 
 
 
