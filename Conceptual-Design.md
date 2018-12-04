@@ -1,6 +1,6 @@
 ## Task 2.1: For the chosen need statement, write the problem definition
 
-|" Design a bug bot which is used in museum or at any public science place, which sound be able to move forward, backward, left, right. it should be able to make sound and more sensitive towards the audience, it should be affordable. it should be made of non toxic materials and work with battery and consume less power and it must be made under Rs 6000 and it must be less height of 15 cms and it must be weigh under 0.5 kg." |
+|" Design a bug bot which is used in museum or at any public science place, which sound be able to move forward, backward, left, right. it should be able to make sound and more sensitive towards the audience, it should be affordable. it should be made of non toxic materials and work with battery and consume less power and it must be made under Rs 6000 and it must be less height of 15 cms and it must be weigh under 2 kg." |
 |----------------------------------------------------------|
 
 ## Task 2.2: Write use case diagram to represent the above system
