@@ -62,5 +62,8 @@
 
 5.### Geometric Layout:
 
+![new doc 2018-12-04 11 52 02_5](https://user-images.githubusercontent.com/42277988/49423348-33847b00-f7bd-11e8-83b9-3442481a801c.jpg)
+
+
 
 
