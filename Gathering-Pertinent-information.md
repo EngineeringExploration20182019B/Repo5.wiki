@@ -165,7 +165,7 @@ Hexa , developed by the Beijing-based Vincross,is a six-legged bot with 19 servo
        8.3mm Blue LED-10/-
        9.Tactile Switch-2/-
       10.5x7cm perfboard-90/-
-      11.Ultrasonic Sensor-5,000/- or ir detector-200/-
+      11.Ultrasonic Sensor-120/- or ir detector-200/-
 
 
 
