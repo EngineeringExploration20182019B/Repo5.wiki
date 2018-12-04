@@ -41,8 +41,8 @@
 ||Low cost|0||
 ||Designed well|--|As compared to datum it is not made with 3d printed materials|
 
-### Product architecture
-1. Creation of functional structure:
+## Product architecture
+### 1. Creation of functional structure:
 
 ![new doc 2018-12-04 11 52 02_1](https://user-images.githubusercontent.com/42277988/49423073-1ac79580-f7bc-11e8-8f26-b8b6a38b812f.jpg)
 
