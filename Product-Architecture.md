@@ -44,5 +44,4 @@
 ### Product architecture
 1. Creation of functional structure:
 
-|Bug bot|
-|-------|
+
