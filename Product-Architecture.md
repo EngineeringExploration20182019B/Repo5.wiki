@@ -57,4 +57,10 @@
 
 4.### Component Heirarchy:
 
+![new doc 2018-12-04 11 52 02_4](https://user-images.githubusercontent.com/42277988/49423276-f324fd00-f7bc-11e8-8046-6cb3543226d6.jpg)
+
+
+5.### Geometric Layout:
+
+
 
