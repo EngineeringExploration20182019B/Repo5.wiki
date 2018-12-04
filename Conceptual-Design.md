@@ -20,6 +20,12 @@
 2.Sensing Obstacles |	Ultrasonic Sensor|By antenna	|Image sensor	|Touch Sensor   |
 3.Making Sound	    |Buzzer	         |Siren	        |  ---	        |   ----        |
 
+## Conceptual Models
+
+### Concept 1:
+
+
+
 
 
 
