@@ -18,8 +18,8 @@
 |1.Energy|Energy|
 |2.Data|Movement|
 
-Electrical Energy|System|Enery
-Data(Obstacles)|--------|Movement
+Electrical Energy ->|System|<-Energy
+Data(Obstacles) --->|------|<-- Movement
 
 ## Glass Box Representation
 ![rp](https://user-images.githubusercontent.com/42761648/46947400-4d94bd80-d098-11e8-80a5-677149fb4d31.png)
