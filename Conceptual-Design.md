@@ -14,6 +14,6 @@
 
 
 ## Morphological Chart
-[template.docx](https://github.com/EngineeringExploration20182019B/Repo5/files/2642444/template.docx)
+https://github.com/EngineeringExploration20182019B/Repo5/issues/2#issue-387118083
 
 
