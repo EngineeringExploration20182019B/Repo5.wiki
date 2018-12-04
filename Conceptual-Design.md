@@ -3,13 +3,19 @@
 |" Design a bug bot which is used in museum or at any public science place, which sound be able to move forward, backward, left, right. it should be able to make sound and more sensitive towards the audience, it should be affordable. it should be made of non toxic materials and work with battery and consume less power and it must be made under Rs 6000 and it must be less height of 15 cms and it must be weigh under 2 kg." |
 |----------------------------------------------------------|
 
-## Task 2.2: Write use case diagram to represent the above system
+## Task 2.2: Write use case diagram to represent the above system:
 
 ![kulikiiuyuh11111](https://user-images.githubusercontent.com/42761648/46947064-4ae59880-d097-11e8-8935-353d3d14e90f.png)
 
+##  Functional Structure:
+
 ![yttghederdrc6465](https://user-images.githubusercontent.com/42761648/46947175-a1eb6d80-d097-11e8-8c9f-32e3be9ba199.png)
 
+## Black Box model
+
 ![chiklifyfyfjjior4e](https://user-images.githubusercontent.com/42761648/46947283-f858ac00-d097-11e8-8e98-f02fed1f6d9d.png)
+
+## Glass Box Representation
 ![rp](https://user-images.githubusercontent.com/42761648/46947400-4d94bd80-d098-11e8-80a5-677149fb4d31.png)
 
 
@@ -39,6 +45,7 @@
 ### Concpet 4:
 
 
+![new doc 2018-12-04 10 30 54_1](https://user-images.githubusercontent.com/42277988/49420732-e4d1e380-f7b2-11e8-9990-b7cdc2057beb.jpg)
 
 
 
