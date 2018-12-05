@@ -68,3 +68,7 @@ and the parts of the bot is also assembled and it is stable to stand.
 ![capture 4](https://user-images.githubusercontent.com/42496117/49494554-ff28c180-f885-11e8-80b1-df863ed3d5c1.PNG)
 
 
+### 5. runks:
+
+
+![capture3](https://user-images.githubusercontent.com/42496117/49494612-35664100-f886-11e8-84e8-8ab73b27b584.PNG)
