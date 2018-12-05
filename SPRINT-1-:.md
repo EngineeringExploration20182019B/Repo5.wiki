@@ -36,3 +36,10 @@ TEST RESULT:
 
 The 4 legs , joints and body of the bot is ready which can hold the servo motor efficiently.
 and the parts of the bot is also assembled and it is stable to stand. 
+
+
+##3D modeled parts
+### 1. Chassi up:
+
+
+![capture](https://user-images.githubusercontent.com/42496117/49494096-7198a200-f884-11e8-96e2-d1a889fa4475.PNG)
