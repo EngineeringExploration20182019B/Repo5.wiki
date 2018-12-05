@@ -51,3 +51,11 @@ and the parts of the bot is also assembled and it is stable to stand.
 
 
 ![capture 1](https://user-images.githubusercontent.com/42496117/49494289-2763f080-f885-11e8-8cb5-82724df2d614.PNG)
+
+
+3.Legs:
+
+
+
+![capture 2](https://user-images.githubusercontent.com/42496117/49494500-dd2f3f00-f885-11e8-8983-80f3f5632de2.PNG)
+
