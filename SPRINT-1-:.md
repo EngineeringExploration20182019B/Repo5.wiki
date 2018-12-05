@@ -32,6 +32,9 @@ main body chassi. Where we need to fix the servo motors.and the designing of the
 FABRICATED PARTS OF SUBSYSTEMS : 
 
 
+![1](https://user-images.githubusercontent.com/42496117/49495727-fb973980-f889-11e8-9034-04378c99fa7e.jpg)
+
+
 TEST RESULT:
 
 The 4 legs , joints and body of the bot is ready which can hold the servo motor efficiently.
