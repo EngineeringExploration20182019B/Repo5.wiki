@@ -38,7 +38,7 @@ The 4 legs , joints and body of the bot is ready which can hold the servo motor 
 and the parts of the bot is also assembled and it is stable to stand. 
 
 
-##3D modeled parts
+## 3D modeled parts
 ### 1. Chassi up:
 
 
