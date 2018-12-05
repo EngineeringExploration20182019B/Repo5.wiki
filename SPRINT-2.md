@@ -1,0 +1,28 @@
+MOVEMENT AND TRANSFORMATION :
+ 
+ASSEMBLY OF THE SPRINT 1:
+ 
+CIRCUIT ANALYSIS :
+
+BILL OF MATERIALS : 
+
+|S.NO|Part name|Material with which they are made of|Description about the parts|quantity required|Fabrication if needed|
+|-----|---------|-----------------------------------|----------------------------|----------------|----------------------|
+|1.|Arduino board|---|MEGA 2560|1|--|
+|2.|Servo motor|---|SG90 9g|12|---|
+|3.|wire M-M, M-F,F-F |---|JUMPER WIRE Dupont cable|set of all|---|
+|4.|zip tags|plastic|3mm width,6-7cm long|20|--|
+
+
+FLOW CHART : 
+
+TEST PLAN : 
+
+In this sprint we took the assembled product from sprint 1 , then we fixed the servo motors the body , joints and legs .Which the bot suppose to move forward ,backward ,left ,right , and main the transformation .and the circuit analysis.
+
+FABRICATED PART : 
+
+TEST RESULT:
+
+The circuit connection is done ,the initialization for all servo is done , now the bot is able move in several directions i.e., forward, backward, left ,right . and transformation the lifting of body is also done respectively.
+ 
