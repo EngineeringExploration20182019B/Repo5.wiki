@@ -53,12 +53,13 @@
 ![5](https://user-images.githubusercontent.com/42496117/49493588-b15e8a00-f882-11e8-8b1e-0bf2d585bfd8.png)
 
 
-### 4. Component Heirarchy:
+### 3. Component Heirarchy:
 
-![new doc 2018-12-04 11 52 02_4](https://user-images.githubusercontent.com/42277988/49423276-f324fd00-f7bc-11e8-8046-6cb3543226d6.jpg)
+![1](https://user-images.githubusercontent.com/42496117/49493887-c851ac00-f883-11e8-938d-e18eb001e07a.png)
 
 
-### 5. Geometric Layout:
+
+### 4. Geometric Layout:
 
 ![new doc 2018-12-04 11 52 02_5](https://user-images.githubusercontent.com/42277988/49423348-33847b00-f7bd-11e8-83b9-3442481a801c.jpg)
 
