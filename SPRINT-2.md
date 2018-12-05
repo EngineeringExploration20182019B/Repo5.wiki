@@ -14,7 +14,9 @@ BILL OF MATERIALS :
 |4.|zip tags|plastic|3mm width,6-7cm long|20|--|
 
 
-FLOW CHART : 
+
+![2](https://user-images.githubusercontent.com/42496117/49496134-2b930c80-f88b-11e8-9f74-6bd38af3d0bc.jpg)
+
 
 TEST PLAN : 
 
