@@ -50,11 +50,8 @@
 
 ### 2. Clustering the associated functions and sub functions:
 
+![5](https://user-images.githubusercontent.com/42496117/49493588-b15e8a00-f882-11e8-8b1e-0bf2d585bfd8.png)
 
-
-### 3.Transformation:
-
-![new doc 2018-12-04 11 52 02_2](https://user-images.githubusercontent.com/42277988/49423219-ba852380-f7bc-11e8-9a4e-1d58baa91af5.jpg)
 
 ### 4. Component Heirarchy:
 
