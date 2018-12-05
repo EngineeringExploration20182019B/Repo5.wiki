@@ -43,3 +43,11 @@ and the parts of the bot is also assembled and it is stable to stand.
 
 
 ![capture](https://user-images.githubusercontent.com/42496117/49494096-7198a200-f884-11e8-96e2-d1a889fa4475.PNG)
+
+
+
+2. Chassi down:
+
+
+
+![capture 1](https://user-images.githubusercontent.com/42496117/49494289-2763f080-f885-11e8-8cb5-82724df2d614.PNG)
