@@ -1,0 +1,38 @@
+3D MODELING AND DRAWING SUBSYSTEMS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+BILL OF MATERIALS
+
+|s.no|Part name|Materials with which the part is made of.|Description about the part|Quantity required|Fabrication process if needed|
+|-----|-------|----------------|-------------|--------|----------|
+|1.|Chassi up|Acrylic sheet|5 mm Thickness|1|stiching|
+|2.|chassi down|Acrylic sheet|5mm Thickness|1|stiching|
+|3.|Legs|Acrylic sheet|4mm Thickness|4|stiching|
+|4.|Links|Acrylic sheet|4mm Thickness|8|stiching|
+|5.|Runks|Acrylic sheet|3mm Thickness|4|stiching|
+
+TEST PLAN :
+ 
+The robot has the 4 legs and a body at middle.so we needed to design the required parts for the leg ,its leg joints and
+main body chassi. Where we need to fix the servo motors.and the designing of these are done by sensitive measurements.   
+
+FABRICATED PARTS OF SUBSYSTEMS : 
+
+
+TEST RESULT:
+
+The 4 legs , joints and body of the bot is ready which can hold the servo motor efficiently.
+and the parts of the bot is also assembled and it is stable to stand. 
