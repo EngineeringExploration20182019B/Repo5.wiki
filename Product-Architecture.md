@@ -44,12 +44,13 @@
 ## Product architecture
 ### 1. Creation of functional structure:
 
+![4](https://user-images.githubusercontent.com/42496117/49493301-a6572a00-f881-11e8-8966-36214da5ce0a.png)
 
 
 
 ### 2. Clustering the associated functions and sub functions:
 
-![new doc 2018-12-04 11 52 02_3](https://user-images.githubusercontent.com/42277988/49423167-7560f180-f7bc-11e8-8c4b-646b6b664693.jpg)
+
 
 ### 3.Transformation:
 
