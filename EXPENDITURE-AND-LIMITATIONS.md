@@ -14,7 +14,7 @@ EXPENDITURE :
 
 LIMITATIONS : 
 
-1.It cannot work above 3 hours .
+1.It cannot work above 3 hours.
 2.The ardunio board gets high load due 12 servo motors.
 3.It cannot rotate completely around i.e.left and right.
 4.There heavy load to lift its own body.
